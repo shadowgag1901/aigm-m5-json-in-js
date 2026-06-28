@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head><title>JSON in JS</title></head>
+<body>
+
+<h1>JSON in JS</h1>
+
+<h2>JSON.stringify</h2>
+<p id="o1"></p>
+
+<h2>JSON.parse</h2>
+<p id="o2"></p>
+
+<h2>Pretty Print</h2>
+<pre id="o3"></pre>
+
+<h2>Array to JSON</h2>
+<p id="o4"></p>
+
+<script>
+let student = { name: "Rahul", age: 21, course: "BCA" };
+let jsonStr = JSON.stringify(student);
+document.getElementById("o1").innerText = jsonStr;
+
+let obj = JSON.parse('{"name":"Priya","age":20}');
+document.getElementById("o2").innerText = obj.name + ", " + obj.age;
+
+document.getElementById("o3").innerText = JSON.stringify(student, null, 2);
+
+let arr = [1, 2, 3];
+document.getElementById("o4").innerText = JSON.stringify(arr);
+</script>
+
+</body>
+</html>
